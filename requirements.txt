@@ -1,0 +1,6 @@
+torch
+pandas
+pillow
+datasets
+transformers
+scikit-learn
